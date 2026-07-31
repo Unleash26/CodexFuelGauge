@@ -50,7 +50,7 @@ final class FuelGaugeView: NSView {
         path.fill()
     }
 
-    static func fillFraction(forSegment index: Int, remainingPercent: Double) -> Double {
+    nonisolated static func fillFraction(forSegment index: Int, remainingPercent: Double) -> Double {
         let clamped = min(max(remainingPercent, 0), 100)
         let segmentStart = Double(index) * 20
         return min(max((clamped - segmentStart) / 20, 0), 1)
