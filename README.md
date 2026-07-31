@@ -1,5 +1,7 @@
 # Codex Fuel Gauge
 
+[English](README.md) | [日本語](README.ja.md)
+
 A tiny, click-through fuel gauge for your weekly Codex quota on macOS.
 
 Codex Fuel Gauge draws a full-height, laboratory-style sight glass at the far right edge of every display. It stays visible across Spaces and full-screen apps while allowing every click, drag, and scroll event to pass through to the app underneath.
