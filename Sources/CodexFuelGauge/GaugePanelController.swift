@@ -3,8 +3,7 @@ import AppKit
 @MainActor
 final class GaugePanelController {
     private enum Layout {
-        static let width: CGFloat = 8
-        static let height: CGFloat = 120
+        static let width: CGFloat = 54
     }
 
     private let panel: NSPanel
@@ -47,11 +46,13 @@ final class GaugePanelController {
     }
 
     private static func panelFrame(for screen: NSScreen) -> NSRect {
-        NSRect(
-            x: screen.frame.maxX - Layout.width,
-            y: screen.frame.midY - Layout.height / 2,
+        let screenFrame = screen.frame
+        let visibleTop = min(max(screen.visibleFrame.maxY, screenFrame.minY), screenFrame.maxY)
+        return NSRect(
+            x: screenFrame.maxX - Layout.width,
+            y: screenFrame.minY,
             width: Layout.width,
-            height: Layout.height
+            height: max(1, visibleTop - screenFrame.minY)
         )
     }
 }
