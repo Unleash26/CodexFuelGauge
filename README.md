@@ -4,6 +4,10 @@ A tiny, click-through fuel gauge for your weekly Codex quota on macOS.
 
 Codex Fuel Gauge draws a full-height, laboratory-style sight glass at the far right edge of every display. It stays visible across Spaces and full-screen apps while allowing every click, drag, and scroll event to pass through to the app underneath.
 
+![Codex Fuel Gauge preview: a full-height chemical-style quota sight glass at the far-right display edge](Docs/images/codex-fuel-gauge-preview.png)
+
+_The preview is a clean 18% sample rendered from the production gauge view; it contains no real desktop content, account data, or usage history._
+
 ## Why
 
 CodexBar is excellent for detailed usage information. Codex Fuel Gauge is the ambient version: no menu and no interaction—just a glanceable weekly fuel level with a live readout.
